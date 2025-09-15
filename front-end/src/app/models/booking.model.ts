@@ -1,0 +1,1 @@
+export interface Booking { id?: number; hotelId?: number; roomId?: number; staffId?: number; customerName?: string; customerEmail?: string; phoneNumber?: string; checkInDate?: string; checkOutDate?: string; status?: string; version?: number; cancellationFee?: number; }

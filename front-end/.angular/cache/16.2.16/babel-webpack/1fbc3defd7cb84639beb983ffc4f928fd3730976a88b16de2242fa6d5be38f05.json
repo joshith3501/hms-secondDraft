@@ -1,0 +1,1 @@
+{"ast":null,"code":"// polyfills\nimport 'zone.js';","map":{"version":3,"names":[],"sources":["C:\\Users\\joshi\\Downloads\\hotel-frontend-final-fixed5\\src\\polyfills.ts"],"sourcesContent":["// polyfills\nimport 'zone.js';"],"mappings":"AAAA;AACA,OAAO,SAAS","ignoreList":[]},"metadata":{},"sourceType":"module","externalDependencies":[]}
